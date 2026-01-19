@@ -1,0 +1,86 @@
+body{
+            font-family: Arial,sans-serif;
+            background-color: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            height: 100vh;/*viewport height*/
+            margin: 0;
+        }
+        .container{
+            background: white;
+            padding: 20px 30px;/*25px top&bottom and 30px left&right*/
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.2);/* 00 means shadow is centered(no hori/vert shift)
+            10px is the blur radius & 0.2 means 20% opacity(alpha)*/
+            width: 350px;
+            height: 830px;
+        }
+        h2{
+            text-align: center;
+            margin-bottom: 20px;
+            color: #0056b3;
+        }
+        
+        .form-label{
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+
+        }
+
+        .form-input{
+            width: 95%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+    .it-label {
+        color: #0066cc;
+    }
+    .it-input {
+        border: 2px solid #0066cc;
+        background-color: #eaf4ff;
+    }
+
+    .hr-label {
+        color: #cc0066;
+    }
+    .hr-input {
+        border: 2px solid #cc0066;
+        background-color: #ffeaf4;
+    }
+
+    .intern-label {
+        color: #009933;
+    }
+    .intern-input {
+        border: 2px solid #009933;
+        background-color: #eaffea;
+    }
+
+    select {
+        /* width: 100%; */
+        padding: 8px;
+        margin-bottom: 15px;
+    }
+
+        .form-file{
+             margin-bottom: 15px; 
+        }
+
+        button{
+            width: 100%;
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover{
+            background-color: #0056b3;
+        }
